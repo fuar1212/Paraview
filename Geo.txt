@@ -1,0 +1,54 @@
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 0 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 1 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 2 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 0 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 1 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 2 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 0 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 1 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 2 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 0 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 1 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 2 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 0 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 1 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 2 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 0 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 1 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+
+ERROR: In vtkDemandDrivenPipeline.cxx, line 765
+vtkPVCompositeDataPipeline (0000013D09BC3E00): Input for connection index 2 on input port index 0 for algorithm vtkXMLPVAnimationWriter (0000013D0A687940) is of type vtkPartitionedDataSetCollection, but a vtkDataSet is required.
+

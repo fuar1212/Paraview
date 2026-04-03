@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<VTKFile type="Collection" version="0.1" byte_order="LittleEndian" header_type="UInt32" compressor="vtkZLibDataCompressor">
+  <Collection>
+    <DataSet timestep="0" group="source9218" part="0" file="Geo Image/Geo Image_source9218T0000.vtpc"/>
+    <DataSet timestep="0" group="source9885" part="0" file="Geo Image/Geo Image_source9885T0000.vtpc"/>
+    <DataSet timestep="0" group="source10943" part="0" file="Geo Image/Geo Image_source10943T0000.vtpc"/>
+    <DataSet timestep="1" group="source9218" part="0" file="Geo Image/Geo Image_source9218T0000.vtpc"/>
+    <DataSet timestep="1" group="source9885" part="0" file="Geo Image/Geo Image_source9885T0000.vtpc"/>
+    <DataSet timestep="1" group="source10943" part="0" file="Geo Image/Geo Image_source10943T0000.vtpc"/>
+  </Collection>
+</VTKFile>
